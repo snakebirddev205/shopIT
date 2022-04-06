@@ -5,16 +5,16 @@ import { composeWithDevTools } from 'redux-devtools-extension';
 import { productsReducer } from './reducers/productsReducer';
 
 const reducer = combineReducers({
-    products: productsReducer
-});
+  products: productsReducer
+})
 
 let initialState = {}
 
 const middleware = [thunk];
 const store = createStore(
-    reducer, 
-    initialState, 
-    composeWithDevTools(applyMiddleware(...middleware))
-    );
+  reducer,
+  initialState,
+  composeWithDevTools(applyMiddleware(...middleware))
+)
 
 export default store;
